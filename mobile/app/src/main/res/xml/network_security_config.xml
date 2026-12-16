@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Oletus: salaamaton HTTP on kielletty kaikkialla. -->
+    <base-config cleartextTrafficPermitted="false" />
+
+    <!--
+        Poikkeus kehityskäyttöön: Flask-backend pyörii omalla koneella ilman HTTPS:ää.
+        10.0.2.2 = emulaattorista katsottuna isäntäkoneen localhost.
+        Jos testaat oikealla puhelimella, lisää tähän koneesi IP-osoite
+        (ja vaihda sama osoite AppContainer.BASE_URL-vakioon).
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>
