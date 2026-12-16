@@ -1,0 +1,28 @@
+# --- Python / Flask (backend/) ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+instance/
+.env
+
+# --- Android / Gradle (mobile/) ---
+build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# --- Käyttöjärjestelmä / editorit ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
