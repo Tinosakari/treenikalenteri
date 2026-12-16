@@ -1,0 +1,5 @@
+# gradlew on shell-skripti: pidetään LF-rivinvaihdot, jotta se toimii myös macOS:llä/Linuxilla.
+mobile/gradlew text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jar binary
