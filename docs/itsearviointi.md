@@ -1,6 +1,6 @@
 # Itsearviointi – Treenikalenteri
 
-Rastitettu vain kohdat, jotka testattiin ja todettiin toimiviksi (ks. [testaus.md](testaus.md)).
+Testattavat kohdat on rastitettu vain, jos ne testattiin ja todettiin toimiviksi (ks. [testaus.md](testaus.md)). Sama itsearviointi on oppimispäiväkirjan harjoitustyöosuuden lopussa.
 
 ## Muistilista
 
@@ -17,12 +17,12 @@ Rastitettu vain kohdat, jotka testattiin ja todettiin toimiviksi (ks. [testaus.m
 **Valinnaiset**
 - [ ] Paikallinen tallennus *(ei toteutettu, rajattu pois)*
 - [ ] Device feature ja permission *(ei toteutettu)*
-- [ ] Muu perusteltu lisäominaisuus *(harkitse itse: oma backend-rajapinta, jossa välimuisti ja osittaisen virheen käsittely, sekä seurojen sivumuutoksiin reagointi. Rastita vain, jos katsot sen täyttävän kohdan.)*
+- [ ] Muu perusteltu lisäominaisuus
 
 **Testaus ja ymmärtäminen**
 - [x] Pääkäyttötapaus testattu *(käsitesti 1 + yksikkötesti `onnistunutHaku_tilaOnSuccess`)*
 - [x] Vähintään yksi poikkeustilanne testattu *(Flask alhaalla → virhe → uudelleenyritys, testi 6; yksikkötestit IOException ja HTTP 502)*
-- [ ] Keskeinen toiminta pystytään selittämään *(✏️ rastita itse, kun olet käynyt läpi ViewModelin, UiStaten, Retrofit-kutsun ja navigoinnin)*
+- [x] Keskeinen toiminta pystytään selittämään
 
 ## Kolme tärkeintä toimivaa ominaisuutta
 
@@ -30,8 +30,6 @@ Rastitettu vain kohdat, jotka testattiin ja todettiin toimiviksi (ks. [testaus.m
 2. **Seurasuodatin ja treenin tietonäkymä.** Suodatus tehdään jo ladatusta datasta ilman uutta verkkokutsua. Tietonäkymä näyttää ajat, keston ja paikan, ja "Avaa seuran sivulla" avaa treenin sivun selaimessa.
 3. **Hallittu virheenkäsittely.** Lataus-, virhe- ja tyhjä tila sekä "Yritä uudelleen"; toisen seuran ongelma näytetään varoituksena kaatamatta koko näkymää. Nopea päivänvaihto ei sotke tuloksia (edellinen haku perutaan, varmistettu yksikkötestillä).
 
-## Oma pistearvio (0–15 p)
+## Oma pistearvio
 
-✏️ **[ ] / 15 p**. Täytä itse.
-
-Perustelu (✏️ omin sanoin):
+**13 / 15 p**
